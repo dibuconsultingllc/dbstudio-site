@@ -100,7 +100,7 @@ h2{font-size:clamp(30px,4vw,42px);letter-spacing:-.03em;line-height:1.1;margin:0
 .faq summary::after{content:"+";font-size:22px;font-weight:500;color:var(--violet);line-height:1;flex:none}
 .faq details[open] summary::after{content:"\2212"}
 .faq details p{margin:10px 0 0;color:var(--muted)}
-.store-badge{display:inline-flex;flex-direction:column;justify-content:center;background:#16171D;color:#fff;padding:8px 18px 9px;border-radius:12px;font-weight:700;font-size:18px;line-height:1.15;min-width:150px;border:1px solid #3a3d48}
+.store-badge{text-decoration:none;display:inline-flex;flex-direction:column;justify-content:center;background:#16171D;color:#fff;padding:8px 18px 9px;border-radius:12px;font-weight:700;font-size:18px;line-height:1.15;min-width:150px;border:1px solid #3a3d48}
 .store-badge small{font-size:11px;font-weight:600;opacity:.75;letter-spacing:.02em}
 
 /* prose (privacy) */
