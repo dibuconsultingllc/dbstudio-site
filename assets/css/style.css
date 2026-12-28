@@ -104,7 +104,7 @@ h2{font-size:clamp(30px,4vw,42px);letter-spacing:-.03em;line-height:1.1;margin:0
 .store-badge small{font-size:11px;font-weight:600;opacity:.75;letter-spacing:.02em}
 
 /* prose (privacy) */
-.prose{max-width:720px;padding-top:48px}
+.prose{max-width:720px;padding-top:48px;padding-bottom:56px}
 .prose h1{font-size:clamp(34px,5vw,48px)}
 .prose h2{font-size:24px;margin-top:36px}
 .prose li{margin:4px 0}
